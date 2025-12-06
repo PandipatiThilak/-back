@@ -1,0 +1,7 @@
+com\vrc\backend\service\ContactService.class
+com\vrc\backend\repository\ContactRepository.class
+com\vrc\backend\VrcBackendApplication.class
+com\vrc\backend\model\Contact.class
+com\vrc\backend\dto\ContactRequest.class
+com\vrc\backend\controller\ContactController.class
+com\vrc\backend\config\CorsConfig.class
